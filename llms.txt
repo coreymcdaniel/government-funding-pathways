@@ -24,4 +24,4 @@ The planner has a nonprofit pathway (11 steps: mission, board, registered agent,
 
 - [Corey McDaniel](https://coreymcdaniel.com/): personal site, apps and contact
 - [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/): directory of Arizona assistance programs
-- [Source code](https://github.com/coreymcd37/government-funding-pathways)
+- [Source code](https://github.com/coreymcdaniel/government-funding-pathways)

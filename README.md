@@ -47,7 +47,7 @@ IndexNow: the ownership file at the site root is `61cc4a7a2b827c7b2de1f9988d5a95
 ## Related
 
 - [Corey McDaniel](https://coreymcdaniel.com/)
-- [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/) ([repo](https://github.com/coreymcd37/CMD-Resource-Hub-Arizona)): Arizona assistance programs
+- [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/) ([repo](https://github.com/coreymcdaniel/CMD-Resource-Hub-Arizona)): Arizona assistance programs
 
 ## License
 

@@ -14,7 +14,7 @@ export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const ORIGIN = "https://startup-funding.coreymcdaniel.com";
 const AS_OF = "October 2026";
 const PERSON = { "@type": "Person", "@id": "https://coreymcdaniel.com/#person", name: "Corey McDaniel", url: "https://coreymcdaniel.com/",
-  sameAs: ["https://github.com/coreymcd37", "https://www.linkedin.com/in/mcdanielcorey"] };
+  sameAs: ["https://github.com/coreymcdaniel", "https://www.linkedin.com/in/mcdanielcorey"] };
 
 export function loadStates() {
   const html = readFileSync(join(ROOT, "index.html"), "utf8");
@@ -157,7 +157,7 @@ ${all.map((s) => `- [${s.name}](${ORIGIN}/${s.slug}/): nonprofit filing in ${s.n
 
 - [Corey McDaniel](https://coreymcdaniel.com/): personal site, apps and contact
 - [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/): directory of Arizona assistance programs
-- [Source code](https://github.com/coreymcd37/government-funding-pathways)
+- [Source code](https://github.com/coreymcdaniel/government-funding-pathways)
 `;
 }
 
