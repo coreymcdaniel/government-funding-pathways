@@ -33,7 +33,7 @@ I am looking for help from developers, designers, nonprofit and small business f
 4. **Money basics.** Clear, plain-language basics on organizing money, budgeting, building financial security, and the basics of the stock market and investing, written as education and not as personal advice.
 5. **Ideas.** What else could this offer to help people get on their feet financially? Please share your thoughts in an issue.
 
-How to help is explained in [CONTRIBUTING.md](CONTRIBUTING.md).
+How to help is explained in [CONTRIBUTING.md](CONTRIBUTING.md). You can also reply in the [help wanted issue](https://github.com/coreymcdaniel/government-funding-pathways/issues/3).
 
 ## Current coverage
 
