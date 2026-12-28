@@ -1,29 +1,29 @@
-# Government Funding Pathways
+# Government Funding Pathways Starting A Non-Profit or For-Profit Company
 
-A free, independent planner for two paths, state by state:
+A free, independent planner and step by step process to start a business with two paths.  Multi State Rules & Options:
 
 - **Nonprofit:** form a nonprofit and get ready for grants (11 steps: mission, board, registered agent, state filing, EIN, bylaws, 501(c)(3), SAM.gov and Grants.gov, grant search, state compliance, other funding).
 - **Small business:** finance a for-profit business (10 steps: entity, EIN and banking, documents, SBA eligibility, SBDC counseling, lenders, application, underwriting, closing, repayment).
 
 It covers **9 states**: Arizona, California, Texas, Florida, Wisconsin, Kentucky, Nevada, New Mexico and Iowa. Each state adds its filing office, fees, rules and official links, and has its own guide page.
 
-**Live:** https://funding.coreymcdaniel.com (formerly coreymcdaniel.com/projects/funding-gateway, which now redirects here)
+**Live:** https://funding.coreymcdaniel.com 
 
-> Independent educational tool by Corey McDaniel. Not affiliated with, endorsed by, or operated by any government agency. Not legal, financial or tax advice. Information as of October 2026; fees and rules change, so always confirm on the official sites.
+> Independent educational tool by Corey McDaniel. Not affiliated with, endorsed by, or operated by any government agency. Information was rechecked as of the end of December 2026; fees and rules change, so always confirm on the official sites that I also list and share links to.
 
 ## Features
 
 - State picker and two pathways, with ideas and examples for each
 - "Key barriers" notes on credit, bankruptcy or IRS debt, criminal history, income and education
 - Checklist progress saved only in your browser (nothing is uploaded, no account)
-- Dark and light themes
+- Dark and light themes for accesability
 - One guide page per state (`/arizona/`, `/kentucky/`, ...) with a link that opens the planner on that state (`/?state=ky`)
 
 ## How it is built
 
-Plain HTML, CSS and a little JavaScript. No framework, no build step for the planner itself.
+I used good ol' plain HTML, some CSS, and a little JavaScript. No framework, no build step for the planner itself.  Simple and editable if you want to edit it or extend anything further. If you do add to this or extend it in any way, I ask that you share the work with me and we make it better together, so give it a fork and lets increase the capability of this.
 
-The state data lives in one place: the `const states = {...}` object in `index.html`. `scripts/build.mjs` reads it and writes the state guide pages, `sitemap.xml`, `llms.txt` and the state links on the planner.
+The state data lives in one place: the `const states = {...}` object in `index.html`. `scripts/build.mjs` reads it and writes the state guide pages, `sitemap.xml`, and the state links on the planner.
 
 ```sh
 node scripts/build.mjs          # regenerate after editing the states object
@@ -34,7 +34,7 @@ To add a state: add it to `states` and to the `<select>` in `index.html`, then r
 
 ## Deploy
 
-Cloudflare Pages (free plan), project `funding-pathways`, custom domain `funding.coreymcdaniel.com`. Deploy the static files (no build command):
+Cloudflare Pages, project `funding-pathways`, custom domain `funding.coreymcdaniel.com`. Deploy the static files (no build command):
 
 ```sh
 npx wrangler pages deploy . --project-name=funding-pathways --branch=main
