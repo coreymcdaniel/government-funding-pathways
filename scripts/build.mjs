@@ -141,9 +141,11 @@ function sitemap(all) {
 function llms(all) {
   return `# Startup Funding
 
-> A free, independent educational planner by Corey McDaniel (Tempe, Arizona) for two paths: forming a nonprofit and seeking grants, or financing a for-profit small business. It covers ${all.length} U.S. states: ${all.map((s) => s.name).join(", ")}. It is not affiliated with any government agency and is not legal, financial or tax advice.
+> A free, independent educational planner and guide by Corey McDaniel to startup a business for two paths: forming a nonprofit and seeking grants, or financing a for-profit small business. It covers ${all.length} U.S. states: ${all.map((s) => s.name).join(", ")}. It is not affiliated with any government agency, but I do link to proper local and federal resources.
 
-The planner has a nonprofit pathway (11 steps: mission, board, registered agent, state filing, EIN, bylaws, 501(c)(3), SAM.gov and Grants.gov, grant search, state compliance, other funding) and a business pathway (10 steps: entity, EIN and banking, documents, eligibility, SBDC counseling, lenders, application, underwriting, closing, repayment). Each state adds its filing office, fees and official links. Checklist progress is saved only in the browser; nothing is uploaded. Information as of ${AS_OF}.
+The planner has a nonprofit pathway (11 steps: mission, board, registered agent, state filing, EIN, bylaws, 501(c)(3), SAM.gov and Grants.gov, grant search, state compliance, other funding) and a business pathway (10 steps: entity, EIN and banking, documents, eligibility, SBDC counseling, lenders, application, underwriting, closing, repayment). Each state adds its filing office, fees and official links. Checklist progress is saved only in the browser; nothing is uploaded. Information as of end of December 2026.
+
+This project is about financial services, government and startup funding, and helping people get on their feet financially, start a business, organize their money and become more financially secure. Help with food, shelter, health care, veterans assistance and other local services is in the state resource guides.
 
 ## Planner
 
@@ -156,6 +158,13 @@ ${all.map((s) => `- [${s.name}](${ORIGIN}/${s.slug}/): nonprofit filing in ${s.n
 ## Related
 
 - [Corey McDaniel](https://coreymcdaniel.com/): personal site, apps and contact
+- [Resource Guides](https://github.com/coreymcdaniel/resource-guides): state and city assistance for people in need
+- [Arizona Resource Guide](https://coreymcdaniel.com/az-resource-guide/): food, shelter, health care, jobs and other help in Phoenix, Tempe and the Valley
+- [California Resources Guide](https://coreymcdaniel.com/california-resources-guide/): help in Los Angeles and LA County
+- [Nevada Resources Guide](https://coreymcdaniel.com/nevada-resources-guide/): help in Las Vegas and Clark County
+- [Colorado Resources Guide](https://coreymcdaniel.com/colorado-resources-guide/): help in Denver and Colorado Springs
+- [New York Resources Guide](https://coreymcdaniel.com/new-york-resources-guide/): help in New York City
+- [New Mexico Resources Guide](https://coreymcdaniel.com/new-mexico-resources-guide/): help in Albuquerque and Santa Fe
 - [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/): directory of Arizona assistance programs
 - [Source code](https://github.com/coreymcdaniel/government-funding-pathways)
 `;
