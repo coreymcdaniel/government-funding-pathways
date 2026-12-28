@@ -91,6 +91,12 @@ npx wrangler pages deploy . --project-name=funding-pathways --branch=main
 
 IndexNow: the ownership file at the site root is `61cc4a7a2b827c7b2de1f9988d5a95a9.txt` (public by design; it only proves the site owns the domain for IndexNow).
 
+## Contributors and recognition
+
+Everyone who helps will be credited. If you open a pull request and it is merged, you will be listed by name or GitHub handle in [CONTRIBUTORS.md](CONTRIBUTORS.md), and a merged pull request counts toward GitHub's Pull Shark achievement. You can open the pull request yourself from your own fork.
+
+You do not need to write code to be recognized. If you suggest a state, a program, a correction or a design idea in an issue, and it is used, I will credit you by name or GitHub handle on the contributors list as well.
+
 ## Thank you
 
 Thank you to everyone who helps and does their part to make a difference. Some things may seem easy to us, but when someone is trying to figure it out, and they are in one of the worst places they never thought they would be, a little simple information that is easy to read and understand can save someone's life. Thank you for helping make that information clear.
